@@ -18,7 +18,6 @@
 - Full-stack engineer, backend-first: **C# / .NET** and **TypeScript**, with Clean Architecture, CQRS and a lot of tests.
 - By day I build REST APIs for ~2,000 users at the Housing Institute of the Province of Buenos Aires, and migrate a legacy **Clipper + DBF** system to audited .NET services. Yes, Clipper.
 - By night I ship my own products, solo, from idea to App Store.
-- I write tests for card games: one of them has **4,000+**.
 
 ### Building
 
@@ -27,7 +26,7 @@
     <td width="64" valign="top"><a href="https://jugar.chanta.ar"><img src="assets/chanta.png" width="48" height="48" alt="Chanta"></a></td>
     <td valign="top">
       <b><a href="https://jugar.chanta.ar">Chanta</a></b> · a roguelike truco card game for iOS and web<br>
-      Deterministic TypeScript engine (seeded RNG, replayable runs) with 4,000+ tests, and every run is re-simulated on the server before it hits the leaderboard. ~2,000 players.<br>
+      Deterministic TypeScript engine (seeded RNG, replayable runs), and every run is re-simulated on the server before it hits the leaderboard. ~2,000 players.<br>
       <sub><a href="https://jugar.chanta.ar">Play in the browser</a> · <a href="https://apps.apple.com/app/id6824525701">App Store</a></sub>
     </td>
   </tr>
