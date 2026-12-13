@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+  <title id="t">Martín Blanco</title>
+  <desc id="d">Full-stack software engineer, .NET and TypeScript, from La Plata, Argentina. Founder of Chanta, Forestfy and Chivilcoy Solutions.</desc>
+  <style>
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="1198" height="338" rx="18" fill="#f7f4ee" stroke="#e4ddd0" stroke-width="2"/>
+  <g stroke="#ece6da" stroke-width="1" opacity=".9"><path d="M0 0V340" /><path d="M40 0V340" /><path d="M80 0V340" /><path d="M120 0V340" /><path d="M160 0V340" /><path d="M200 0V340" /><path d="M240 0V340" /><path d="M280 0V340" /><path d="M320 0V340" /><path d="M360 0V340" /><path d="M400 0V340" /><path d="M440 0V340" /><path d="M480 0V340" /><path d="M520 0V340" /><path d="M560 0V340" /><path d="M600 0V340" /><path d="M640 0V340" /><path d="M680 0V340" /><path d="M720 0V340" /><path d="M760 0V340" /><path d="M800 0V340" /><path d="M840 0V340" /><path d="M880 0V340" /><path d="M920 0V340" /><path d="M960 0V340" /><path d="M1000 0V340" /><path d="M1040 0V340" /><path d="M1080 0V340" /><path d="M1120 0V340" /><path d="M1160 0V340" /><path d="M0 0H1200" /><path d="M0 40H1200" /><path d="M0 80H1200" /><path d="M0 120H1200" /><path d="M0 160H1200" /><path d="M0 200H1200" /><path d="M0 240H1200" /><path d="M0 280H1200" /><path d="M0 320H1200" /></g>
+  <rect x="1" y="1" width="1198" height="338" rx="18" fill="none" stroke="#e4ddd0" stroke-width="2"/>
+
+  <text x="64" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#7a7368">~/la-plata <tspan fill="#b7791f">$</tspan> whoami<tspan class="cursor" fill="#b7791f"> ▍</tspan></text>
+  <text x="62" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="800" font-size="72" letter-spacing="-2.5" fill="#1d1c19">Martín Blanco</text>
+  <text x="64" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="26" fill="#57524a">Full-stack software engineer, backend-first</text>
+  <text x="64" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" fill="#7a7368">.NET · TypeScript · Supabase · Solidity</text>
+  <text x="64" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#7a7368" opacity=".85">La Plata, Argentina</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19">
+    <text x="820" y="128" fill="#7a7368"><tspan fill="#b7791f">$</tspan> ls ~/building</text>
+    <text x="820" y="170" fill="#1d1c19">chanta/</text>
+    <text x="820" y="204" fill="#1d1c19">forestfy/</text>
+    <text x="820" y="238" fill="#1d1c19">chivilcoy-solutions/</text>
+  </g>
+</svg>
